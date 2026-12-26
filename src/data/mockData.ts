@@ -6,28 +6,28 @@ import type {
 } from "./types";
 
 export const initialCustomers: Customer[] = [
-  { id: "C-٠٠١", name: "أحمد محمد السيد", phone: "٠٥٠١٢٣٤٥٦٧", cars: 2, totalSpent: 12400, debt: 0, lastVisit: "٢٧ أغسطس ٢٠٢٦", status: "نشط", email: "ahmed.sayed@gmail.com", address: "الرياض — حي الملك فهد", type: "فرد", createdAt: "يناير ٢٠٢٣" },
-  { id: "C-٠٠٢", name: "سارة عبدالله الغامدي", phone: "٠٥٥٩٨٧٦٥٤٣", cars: 1, totalSpent: 4200, debt: 850, lastVisit: "٢٤ أغسطس ٢٠٢٦", status: "دين", email: "sara.ghamdi@hotmail.com", address: "الرياض — حي العليا", type: "فرد", createdAt: "مارس ٢٠٢٤" },
-  { id: "C-٠٠٣", name: "فيصل عبدالعزيز الحربي", phone: "٠٥٦٣٣٢١١٠٠", cars: 3, totalSpent: 32700, debt: 0, lastVisit: "٢٠ أغسطس ٢٠٢٦", status: "نشط", email: "f.harbi@company.sa", address: "الرياض — حي اليرموك", type: "فرد", createdAt: "أغسطس ٢٠٢١" },
-  { id: "C-٠٠٤", name: "ريم سعد العتيبي", phone: "٠٥٤٤٤٥٥٦٦٧", cars: 1, totalSpent: 6100, debt: 1200, lastVisit: "١٥ أغسطس ٢٠٢٦", status: "دين", email: "reem.otaibi@gmail.com", address: "الرياض — حي النزهة", type: "فرد", createdAt: "يونيو ٢٠٢٣" },
-  { id: "C-٠٠٥", name: "ناصر محمد القحطاني", phone: "٠٥٩٨٨٧٧٦٦٥", cars: 2, totalSpent: 21500, debt: 0, lastVisit: "١٨ أغسطس ٢٠٢٦", status: "نشط", email: "nasser.q@gmail.com", address: "الرياض — حي الربوة", type: "فرد", createdAt: "فبراير ٢٠٢٢" },
-  { id: "C-٠٠٦", name: "هند عبدالله الشمري", phone: "٠٥٣٢١٢٣٤٥٦", cars: 1, totalSpent: 8900, debt: 3400, lastVisit: "١٠ أغسطس ٢٠٢٦", status: "دين", email: "hind.shammari@gmail.com", address: "الرياض — حي الصحافة", type: "فرد", createdAt: "نوفمبر ٢٠٢٢" },
-  { id: "C-٠٠٧", name: "طارق سلطان العمري", phone: "٠٥٧٦٥٤٣٢١٠", cars: 4, totalSpent: 48200, debt: 0, lastVisit: "٢٦ أغسطس ٢٠٢٦", status: "VIP", email: "tariq.omari@enterprise.com", address: "الرياض — حي الحمراء", type: "شركة", createdAt: "مارس ٢٠٢٠" },
-  { id: "C-٠٠٨", name: "نورة خالد الدوسري", phone: "٠٥٠٩٩٨٨٧٧٦", cars: 1, totalSpent: 2300, debt: 0, lastVisit: "٥ أغسطس ٢٠٢٦", status: "نشط", email: "noura.d@hotmail.com", address: "الرياض — حي الوادي", type: "فرد", createdAt: "أبريل ٢٠٢٥" },
+  { id: "C-٠٠١", name: "العميل (كود C-01)", phone: "٠٥X-XXXX-••••", cars: 2, totalSpent: 12400, debt: 0, lastVisit: "٢٧ أغسطس ٢٠٢٦", status: "نشط", email: "demo-user@system.local", address: "الرياض — حي الملك فهد", type: "فرد", createdAt: "يناير ٢٠٢٣" },
+  { id: "C-٠٠٢", name: "العميل (كود C-02)", phone: "٠٥X-XXXX-••••", cars: 1, totalSpent: 4200, debt: 850, lastVisit: "٢٤ أغسطس ٢٠٢٦", status: "دين", email: "demo-user@system.local", address: "الرياض — حي العليا", type: "فرد", createdAt: "مارس ٢٠٢٤" },
+  { id: "C-٠٠٣", name: "العميل (كود C-03)", phone: "٠٥X-XXXX-••••", cars: 3, totalSpent: 32700, debt: 0, lastVisit: "٢٠ أغسطس ٢٠٢٦", status: "نشط", email: "demo-user@system.local", address: "الرياض — حي اليرموك", type: "فرد", createdAt: "أغسطس ٢٠٢١" },
+  { id: "C-٠٠٤", name: "العميل (كود C-04)", phone: "٠٥X-XXXX-••••", cars: 1, totalSpent: 6100, debt: 1200, lastVisit: "١٥ أغسطس ٢٠٢٦", status: "دين", email: "demo-user@system.local", address: "الرياض — حي النزهة", type: "فرد", createdAt: "يونيو ٢٠٢٣" },
+  { id: "C-٠٠٥", name: "العميل (كود C-05)", phone: "٠٥X-XXXX-••••", cars: 2, totalSpent: 21500, debt: 0, lastVisit: "١٨ أغسطس ٢٠٢٦", status: "نشط", email: "demo-user@system.local", address: "الرياض — حي الربوة", type: "فرد", createdAt: "فبراير ٢٠٢٢" },
+  { id: "C-٠٠٦", name: "العميل (كود C-06)", phone: "٠٥X-XXXX-••••", cars: 1, totalSpent: 8900, debt: 3400, lastVisit: "١٠ أغسطس ٢٠٢٦", status: "دين", email: "demo-user@system.local", address: "الرياض — حي الصحافة", type: "فرد", createdAt: "نوفمبر ٢٠٢٢" },
+  { id: "C-٠٠٧", name: "العميل (كود C-07)", phone: "٠٥X-XXXX-••••", cars: 4, totalSpent: 48200, debt: 0, lastVisit: "٢٦ أغسطس ٢٠٢٦", status: "VIP", email: "demo-user@system.local", address: "الرياض — حي الحمراء", type: "شركة", createdAt: "مارس ٢٠٢٠" },
+  { id: "C-٠٠٨", name: "العميل (كود C-08)", phone: "٠٥X-XXXX-••••", cars: 1, totalSpent: 2300, debt: 0, lastVisit: "٥ أغسطس ٢٠٢٦", status: "نشط", email: "demo-user@system.local", address: "الرياض — حي الوادي", type: "فرد", createdAt: "أبريل ٢٠٢٥" },
 ];
 
 export const initialVehicles: Vehicle[] = [
-  { plate: "أ ب ج ١٢٣٤", make: "تويوتا", model: "كامري", year: "٢٠٢٢", color: "أبيض", owner: "أحمد محمد السيد", mileage: 45200, lastService: "٢٧ أغسطس ٢٠٢٦", vin: "JT2BF22K1W0156789", trim: "SE Sport", registeredAt: "مارس ٢٠٢٢", ownershipHistory: ["أحمد محمد السيد"] },
-  { plate: "د هـ و ٥٦٧٨", make: "هونداي", model: "سوناتا", year: "٢٠٢١", color: "رمادي", owner: "سارة عبدالله", mileage: 62800, lastService: "٢٤ أغسطس ٢٠٢٦", vin: "KMHCT4AE5CU123456", trim: "Smart", registeredAt: "يوليو ٢٠٢١", ownershipHistory: ["خالد ماجد", "سارة عبدالله"] },
-  { plate: "ز ح ط ٩١١٢", make: "نيسان", model: "باترول", year: "٢٠٢٣", color: "أسود", owner: "فيصل الحربي", mileage: 23100, lastService: "٢٠ أغسطس ٢٠٢٦", vin: "JN8AY2ND0H9700123", trim: "Platinum LE", registeredAt: "يناير ٢٠٢٣", ownershipHistory: ["فيصل الحربي"] },
-  { plate: "ي ك ل ٣٤٥٦", make: "كيا", model: "سبورتاج", year: "٢٠٢٢", color: "أحمر", owner: "ريم العتيبي", mileage: 38500, lastService: "١٥ أغسطس ٢٠٢٦", vin: "KNDPM3AC1H7123456", trim: "EX", registeredAt: "أغسطس ٢٠٢٢", ownershipHistory: ["ريم العتيبي"] },
-  { plate: "م ن س ٧٨٩٠", make: "لكزس", model: "LX 570", year: "٢٠٢٣", color: "فضي", owner: "ناصر القحطاني", mileage: 15700, lastService: "١٨ أغسطس ٢٠٢٦", vin: "JTJHY7AX5G4123456", trim: "Executive", registeredAt: "مارس ٢٠٢٣", ownershipHistory: ["ناصر القحطاني"] },
-  { plate: "ع غ ف ٢١٣٤", make: "BMW", model: "X5", year: "٢٠٢٣", color: "أزرق", owner: "طارق العمري", mileage: 28900, lastService: "٢٦ أغسطس ٢٠٢٦", vin: "5UXCR6C04L9B12345", trim: "xDrive40i", registeredAt: "فبراير ٢٠٢٣", ownershipHistory: ["طارق العمري"] },
+  { plate: "أ ب ج ١٢٣٤", make: "تويوتا", model: "كامري", year: "٢٠٢٢", color: "أبيض", owner: "العميل (كود C-01)", mileage: 45200, lastService: "٢٧ أغسطس ٢٠٢٦", vin: "JT2BF22K1W0156789", trim: "SE Sport", registeredAt: "مارس ٢٠٢٢", ownershipHistory: ["العميل (كود C-01)"] },
+  { plate: "د هـ و ٥٦٧٨", make: "هونداي", model: "سوناتا", year: "٢٠٢١", color: "رمادي", owner: "العميل (كود C-02)", mileage: 62800, lastService: "٢٤ أغسطس ٢٠٢٦", vin: "KMHCT4AE5CU123456", trim: "Smart", registeredAt: "يوليو ٢٠٢١", ownershipHistory: ["خالد ماجد", "العميل (كود C-02)"] },
+  { plate: "ز ح ط ٩١١٢", make: "نيسان", model: "باترول", year: "٢٠٢٣", color: "أسود", owner: "العميل (كود C-03)", mileage: 23100, lastService: "٢٠ أغسطس ٢٠٢٦", vin: "JN8AY2ND0H9700123", trim: "Platinum LE", registeredAt: "يناير ٢٠٢٣", ownershipHistory: ["العميل (كود C-03)"] },
+  { plate: "ي ك ل ٣٤٥٦", make: "كيا", model: "سبورتاج", year: "٢٠٢٢", color: "أحمر", owner: "العميل (كود C-04)", mileage: 38500, lastService: "١٥ أغسطس ٢٠٢٦", vin: "KNDPM3AC1H7123456", trim: "EX", registeredAt: "أغسطس ٢٠٢٢", ownershipHistory: ["العميل (كود C-04)"] },
+  { plate: "م ن س ٧٨٩٠", make: "لكزس", model: "LX 570", year: "٢٠٢٣", color: "فضي", owner: "العميل (كود C-05)", mileage: 15700, lastService: "١٨ أغسطس ٢٠٢٦", vin: "JTJHY7AX5G4123456", trim: "Executive", registeredAt: "مارس ٢٠٢٣", ownershipHistory: ["العميل (كود C-05)"] },
+  { plate: "ع غ ف ٢١٣٤", make: "BMW", model: "X5", year: "٢٠٢٣", color: "أزرق", owner: "العميل (كود C-07)", mileage: 28900, lastService: "٢٦ أغسطس ٢٠٢٦", vin: "5UXCR6C04L9B12345", trim: "xDrive40i", registeredAt: "فبراير ٢٠٢٣", ownershipHistory: ["العميل (كود C-07)"] },
 ];
 
 export const initialParts: Part[] = [
   { sku: "FLT-OIL-001", name: "فلتر زيت محرك", category: "فلاتر", brand: "Mann Filter", stock: 42, minStock: 10, price: 35, compatible: ["تويوتا كامري", "هونداي سوناتا"], barcode: "4011558036173", oem: "90915-10003", salesUoM: "قطعة", alternatives: ["FLT-OIL-002", "FLT-OIL-003"], averageCost: 22, available: 38, allocated: 4 },
-  { sku: "BRK-PAD-F01", name: "تيل فرامل أمامي", category: "فرامل", brand: "Brembo", stock: 8, minStock: 10, price: 220, compatible: ["نيسان باترول", "تويوتا لاند كروزر"], barcode: "8020584018842", oem: "44060-VJ325", salesUoM: "طقم", alternatives: ["BRK-PAD-F02"], averageCost: 150, available: 6, allocated: 2 },
+  { sku: "BRK-PAD-F01", name: "تيل فرامل أمامي", category: "فرامل", brand: "Brembo", stock: 8, minStock: 10, price: 220, compatible: ["نيسان باترول", "تويوتا لاند كروزر"], barcode: "80205X-XXX-0000", oem: "44060-VJ325", salesUoM: "طقم", alternatives: ["BRK-PAD-F02"], averageCost: 150, available: 6, allocated: 2 },
   { sku: "AIR-FLT-002", name: "فلتر هواء محرك", category: "فلاتر", brand: "K&N", stock: 25, minStock: 8, price: 85, compatible: ["كيا سبورتاج", "هيونداي توسان"], barcode: "24844007482", oem: "28113-2S000", salesUoM: "قطعة", alternatives: ["AIR-FLT-003"], averageCost: 58, available: 23, allocated: 2 },
   { sku: "OIL-5W30-003", name: "زيت محرك 5W-30 4L", category: "زيوت", brand: "Mobil 1", stock: 60, minStock: 20, price: 140, compatible: ["جميع السيارات"], barcode: "00717122002688", oem: "—", salesUoM: "لتر", alternatives: ["OIL-5W40-004"], averageCost: 95, available: 60, allocated: 0 },
   { sku: "SPK-PLG-004", name: "شمعات إشعال NGK", category: "إشعال", brand: "NGK", stock: 3, minStock: 20, price: 45, compatible: ["تويوتا", "لكزس"], barcode: "77353048000", oem: "90919-01233", salesUoM: "قطعة", alternatives: [], averageCost: 32, available: 3, allocated: 0 },
@@ -59,7 +59,7 @@ export const initialServices: Service[] = [
 export const initialTechnicians: Technician[] = [
   {
     id: "TECH-٠١", name: "خالد إبراهيم", specialty: "ميكانيكا عامة",
-    phone: "٠٥٠١١١٢٢٣٣", status: "نشط", tasks: 4, maxTasks: 6,
+    phone: "٠٥X-XXXX-••••", status: "نشط", tasks: 4, maxTasks: 6,
     rating: 4.8, completedJobs: 312, joinDate: "يناير ٢٠٢٠",
     employeeId: "EMP-٠١", efficiency: 94,
     currentTasks: [
@@ -73,7 +73,7 @@ export const initialTechnicians: Technician[] = [
   },
   {
     id: "TECH-٠٢", name: "محمد علي", specialty: "كهرباء وكمبيوتر",
-    phone: "٠٥٥٢٢٣٣٤٤٥", status: "نشط", tasks: 5, maxTasks: 6,
+    phone: "٠٥X-XXXX-••••", status: "نشط", tasks: 5, maxTasks: 6,
     rating: 4.6, completedJobs: 248, joinDate: "مارس ٢٠٢١",
     employeeId: "EMP-٠٢", efficiency: 88,
     currentTasks: [
@@ -86,7 +86,7 @@ export const initialTechnicians: Technician[] = [
   },
   {
     id: "TECH-٠٣", name: "عمر حسن", specialty: "هيكل ودهان",
-    phone: "٠٥٦٣٣٤٤٥٥٦", status: "نشط", tasks: 2, maxTasks: 6,
+    phone: "٠٥X-XXXX-••••", status: "نشط", tasks: 2, maxTasks: 6,
     rating: 4.9, completedJobs: 407, joinDate: "يوليو ٢٠١٩",
     employeeId: "EMP-٠٣", efficiency: 97,
     currentTasks: [
@@ -98,7 +98,7 @@ export const initialTechnicians: Technician[] = [
   },
   {
     id: "TECH-٠٤", name: "سامي نور", specialty: "مكيفات وتبريد",
-    phone: "٠٥٤٤٤٥٥٦٦٧", status: "مشغول", tasks: 6, maxTasks: 6,
+    phone: "٠٥X-XXXX-••••", status: "مشغول", tasks: 6, maxTasks: 6,
     rating: 4.5, completedJobs: 189, joinDate: "أكتوبر ٢٠٢٢",
     employeeId: "EMP-٠٤", efficiency: 82,
     currentTasks: [
@@ -110,7 +110,7 @@ export const initialTechnicians: Technician[] = [
   },
   {
     id: "TECH-٠٥", name: "يوسف كريم", specialty: "إطارات وتوازن",
-    phone: "٠٥٩٦٦٧٧٨٨٩", status: "نشط", tasks: 1, maxTasks: 6,
+    phone: "٠٥X-XXXX-••••", status: "نشط", tasks: 1, maxTasks: 6,
     rating: 4.3, completedJobs: 156, joinDate: "فبراير ٢٠٢٣",
     employeeId: "EMP-٠٥", efficiency: 79,
     currentTasks: [
@@ -123,37 +123,37 @@ export const initialTechnicians: Technician[] = [
 ];
 
 export const initialWorkOrders: WorkOrder[] = [
-  { id: "WO-١٠٤٧", customer: "أحمد محمد السيد", car: "تويوتا كامري ٢٠٢٢", services: ["تغيير زيت", "فلتر هواء"], parts: ["فلتر زيت", "زيت محرك ٥W-30"], tech: "خالد إبراهيم", status: "مكتمل", priority: "عادي", total: 350, date: "٢٧ أغسطس ٢٠٢٦", progress: 100, estimateId: "QT-٢٠٢٦-٠٢٠", startedAt: "٢٧ أغسطس ٨:٠٠ص", completedAt: "٢٧ أغسطس ٩:٣٠ص", notes: "العميل طلب استخدام زيت موبيل ١ فقط" },
-  { id: "WO-١٠٤٦", customer: "سارة عبدالله", car: "هونداي سوناتا ٢٠٢١", services: ["فحص شامل", "تنظيف"], parts: [], tech: "محمد علي", status: "جاري", priority: "عادي", total: 800, date: "٢٧ أغسطس ٢٠٢٦", progress: 60, startedAt: "٢٧ أغسطس ٨:١٥ص", notes: "صوت طقطقة من الأمام الأيسر" },
-  { id: "WO-١٠٤٥", customer: "فيصل الحربي", car: "نيسان باترول ٢٠٢٣", services: ["تغيير فرامل أمامية"], parts: ["تيل فرامل", "قرص فرامل"], tech: "عمر حسن", status: "انتظار قطع", priority: "عاجل", total: 1200, date: "٢٦ أغسطس ٢٠٢٦", progress: 30, startedAt: "٢٦ أغسطس ٩:٠٠ص", notes: "", supplements: [{ reason: "تآكل أقراص الفرامل الخلفية أيضاً", amount: 380, status: "بانتظار الموافقة", requestedAt: "٢٦ أغسطس ٢٠٢٦" }] },
-  { id: "WO-١٠٤٤", customer: "ريم العتيبي", car: "كيا سبورتاج ٢٠٢٢", services: ["فحص كمبيوتر", "كهرباء"], parts: ["حساس ABS"], tech: "سامي نور", status: "جاري", priority: "عاجل", total: 650, date: "٢٦ أغسطس ٢٠٢٦", progress: 75, startedAt: "٢٦ أغسطس ٧:٤٥ص", notes: "ضوء ABS مضيء — تشخيص مطلوب" },
-  { id: "WO-١٠٤٣", customer: "ناصر القحطاني", car: "لكزس LX ٢٠٢٣", services: ["صيانة دورية ١٠K"], parts: ["زيت", "فلاتر", "شمعات"], tech: "خالد إبراهيم", status: "مكتمل", priority: "VIP", total: 2100, date: "٢٥ أغسطس ٢٠٢٦", progress: 100, estimateId: "QT-٢٠٢٦-٠٢٠", startedAt: "٢٥ أغسطس ٩:٠٠ص", completedAt: "٢٥ أغسطس ١٢:٣٠م", notes: "عميل VIP — تنبيه قبل تسليم السيارة" },
-  { id: "WO-١٠٤٢", customer: "طارق العمري", car: "BMW X5 ٢٠٢٣", services: ["تعليق وإطارات"], parts: ["مساعد أمامي يسار"], tech: "يوسف كريم", status: "مجدول", priority: "VIP", total: 3400, date: "٢٨ أغسطس ٢٠٢٦", progress: 0, notes: "موعد مؤكد الساعة ١٠:٠٠ص" },
+  { id: "WO-١٠٤٧", customer: "العميل (كود C-01)", car: "تويوتا كامري ٢٠٢٢", services: ["تغيير زيت", "فلتر هواء"], parts: ["فلتر زيت", "زيت محرك ٥W-30"], tech: "خالد إبراهيم", status: "مكتمل", priority: "عادي", total: 350, date: "٢٧ أغسطس ٢٠٢٦", progress: 100, estimateId: "QT-٢٠٢٦-٠٢٠", startedAt: "٢٧ أغسطس ٨:٠٠ص", completedAt: "٢٧ أغسطس ٩:٣٠ص", notes: "العميل طلب استخدام زيت موبيل ١ فقط" },
+  { id: "WO-١٠٤٦", customer: "العميل (كود C-02)", car: "هونداي سوناتا ٢٠٢١", services: ["فحص شامل", "تنظيف"], parts: [], tech: "محمد علي", status: "جاري", priority: "عادي", total: 800, date: "٢٧ أغسطس ٢٠٢٦", progress: 60, startedAt: "٢٧ أغسطس ٨:١٥ص", notes: "صوت طقطقة من الأمام الأيسر" },
+  { id: "WO-١٠٤٥", customer: "العميل (كود C-03)", car: "نيسان باترول ٢٠٢٣", services: ["تغيير فرامل أمامية"], parts: ["تيل فرامل", "قرص فرامل"], tech: "عمر حسن", status: "انتظار قطع", priority: "عاجل", total: 1200, date: "٢٦ أغسطس ٢٠٢٦", progress: 30, startedAt: "٢٦ أغسطس ٩:٠٠ص", notes: "", supplements: [{ reason: "تآكل أقراص الفرامل الخلفية أيضاً", amount: 380, status: "بانتظار الموافقة", requestedAt: "٢٦ أغسطس ٢٠٢٦" }] },
+  { id: "WO-١٠٤٤", customer: "العميل (كود C-04)", car: "كيا سبورتاج ٢٠٢٢", services: ["فحص كمبيوتر", "كهرباء"], parts: ["حساس ABS"], tech: "سامي نور", status: "جاري", priority: "عاجل", total: 650, date: "٢٦ أغسطس ٢٠٢٦", progress: 75, startedAt: "٢٦ أغسطس ٧:٤٥ص", notes: "ضوء ABS مضيء — تشخيص مطلوب" },
+  { id: "WO-١٠٤٣", customer: "العميل (كود C-05)", car: "لكزس LX ٢٠٢٣", services: ["صيانة دورية ١٠K"], parts: ["زيت", "فلاتر", "شمعات"], tech: "خالد إبراهيم", status: "مكتمل", priority: "VIP", total: 2100, date: "٢٥ أغسطس ٢٠٢٦", progress: 100, estimateId: "QT-٢٠٢٦-٠٢٠", startedAt: "٢٥ أغسطس ٩:٠٠ص", completedAt: "٢٥ أغسطس ١٢:٣٠م", notes: "عميل VIP — تنبيه قبل تسليم السيارة" },
+  { id: "WO-١٠٤٢", customer: "العميل (كود C-07)", car: "BMW X5 ٢٠٢٣", services: ["تعليق وإطارات"], parts: ["مساعد أمامي يسار"], tech: "يوسف كريم", status: "مجدول", priority: "VIP", total: 3400, date: "٢٨ أغسطس ٢٠٢٦", progress: 0, notes: "موعد مؤكد الساعة ١٠:٠٠ص" },
 ];
 
 export const initialAppointments: Appointment[] = [
-  { id: "APT-٠١", day: 0, hour: 1, customer: "عبدالرحمن سالم", service: "فحص محرك", car: "BMW X5", tech: "محمد علي", color: "sky", displayTime: "٩:٠٠ ص", displayStatus: "قادم", complaintNotes: "أصوات غير طبيعية عند التسارع", estimatedDuration: "١.٥ ساعة" },
-  { id: "APT-٠٢", day: 0, hour: 3, customer: "نورة محمد", service: "تغيير زيت", car: "مرسيدس C200", tech: "خالد إبراهيم", color: "emerald", displayTime: "١٠:٣٠ ص", displayStatus: "وصل", complaintNotes: "", estimatedDuration: "٠.٥ ساعة" },
-  { id: "APT-٠٣", day: 1, hour: 2, customer: "طارق العمري", service: "فرامل وإطارات", car: "فورد F-150", tech: "عمر حسن", color: "amber", displayTime: "١٢:٠٠ م", displayStatus: "قادم", complaintNotes: "اهتزاز عند الفرملة على سرعات عالية", estimatedDuration: "٢ ساعة" },
-  { id: "APT-٠٤", day: 2, hour: 0, customer: "هند الشمري", service: "تكييف", car: "شيفرولية تاهو", tech: "سامي نور", color: "rose", displayTime: "٢:٠٠ م", displayStatus: "قادم", complaintNotes: "المكيف لا يبرد بشكل كافٍ", estimatedDuration: "١ ساعة" },
-  { id: "APT-٠٥", day: 2, hour: 4, customer: "سلطان الدوسري", service: "صيانة شاملة", car: "تويوتا لاند كروزر", tech: "خالد إبراهيم", color: "amber", displayTime: "٤:٠٠ م", displayStatus: "مؤكد", complaintNotes: "", estimatedDuration: "٣ ساعات" },
-  { id: "APT-٠٦", day: 3, hour: 1, customer: "أحمد السيد", service: "كهرباء", car: "كامري ٢٠٢٢", tech: "سامي نور", color: "sky", displayTime: "٩:٠٠ ص", displayStatus: "قادم", complaintNotes: "ضوء المحرك مضيء ورمز خطأ على لوحة التحكم", estimatedDuration: "١ ساعة" },
-  { id: "APT-٠٧", day: 4, hour: 2, customer: "فيصل الحربي", service: "تعليق", car: "باترول ٢٠٢٣", tech: "يوسف كريم", color: "emerald", displayTime: "١١:٠٠ ص", displayStatus: "قادم", complaintNotes: "", estimatedDuration: "١.٥ ساعة" },
-  { id: "APT-٠٨", day: 5, hour: 0, customer: "ريم العتيبي", service: "فحص شامل", car: "سبورتاج ٢٠٢٢", tech: "محمد علي", color: "rose", displayTime: "٨:٠٠ ص", displayStatus: "قادم", complaintNotes: "فحص شامل قبل رحلة طويلة", estimatedDuration: "١.٥ ساعة" },
+  { id: "APT-٠١", day: 0, hour: 1, customer: "العميل (كود C-09)", service: "فحص محرك", car: "BMW X5", tech: "محمد علي", color: "sky", displayTime: "٩:٠٠ ص", displayStatus: "قادم", complaintNotes: "أصوات غير طبيعية عند التسارع", estimatedDuration: "١.٥ ساعة" },
+  { id: "APT-٠٢", day: 0, hour: 3, customer: "العميل (كود C-10)", service: "تغيير زيت", car: "مرسيدس C200", tech: "خالد إبراهيم", color: "emerald", displayTime: "١٠:٣٠ ص", displayStatus: "وصل", complaintNotes: "", estimatedDuration: "٠.٥ ساعة" },
+  { id: "APT-٠٣", day: 1, hour: 2, customer: "العميل (كود C-07)", service: "فرامل وإطارات", car: "فورد F-150", tech: "عمر حسن", color: "amber", displayTime: "١٢:٠٠ م", displayStatus: "قادم", complaintNotes: "اهتزاز عند الفرملة على سرعات عالية", estimatedDuration: "٢ ساعة" },
+  { id: "APT-٠٤", day: 2, hour: 0, customer: "العميل (كود C-06)", service: "تكييف", car: "شيفرولية تاهو", tech: "سامي نور", color: "rose", displayTime: "٢:٠٠ م", displayStatus: "قادم", complaintNotes: "المكيف لا يبرد بشكل كافٍ", estimatedDuration: "١ ساعة" },
+  { id: "APT-٠٥", day: 2, hour: 4, customer: "العميل (كود C-11)", service: "صيانة شاملة", car: "تويوتا لاند كروزر", tech: "خالد إبراهيم", color: "amber", displayTime: "٤:٠٠ م", displayStatus: "مؤكد", complaintNotes: "", estimatedDuration: "٣ ساعات" },
+  { id: "APT-٠٦", day: 3, hour: 1, customer: "العميل (كود C-01)", service: "كهرباء", car: "كامري ٢٠٢٢", tech: "سامي نور", color: "sky", displayTime: "٩:٠٠ ص", displayStatus: "قادم", complaintNotes: "ضوء المحرك مضيء ورمز خطأ على لوحة التحكم", estimatedDuration: "١ ساعة" },
+  { id: "APT-٠٧", day: 4, hour: 2, customer: "العميل (كود C-03)", service: "تعليق", car: "باترول ٢٠٢٣", tech: "يوسف كريم", color: "emerald", displayTime: "١١:٠٠ ص", displayStatus: "قادم", complaintNotes: "", estimatedDuration: "١.٥ ساعة" },
+  { id: "APT-٠٨", day: 5, hour: 0, customer: "العميل (كود C-04)", service: "فحص شامل", car: "سبورتاج ٢٠٢٢", tech: "محمد علي", color: "rose", displayTime: "٨:٠٠ ص", displayStatus: "قادم", complaintNotes: "فحص شامل قبل رحلة طويلة", estimatedDuration: "١.٥ ساعة" },
 ];
 
 export const initialInvoices: Invoice[] = [
-  { id: "INV-٢٠٢٦-٠٤٧", customer: "أحمد محمد السيد", workOrder: "WO-١٠٤٧", date: "٢٧ أغسطس ٢٠٢٦", subtotal: 350, vat: 52.5, total: 402.5, paid: 402.5, balance: 0, status: "مدفوع", discount: 0, car: "تويوتا كامري ٢٠٢٢", paidAt: "٢٧ أغسطس ٢٠٢٦", payments: [{ amount: 402.5, method: "بطاقة ائتمانية", date: "٢٧ أغسطس ٢٠٢٦" }] },
-  { id: "INV-٢٠٢٦-٠٤٦", customer: "سارة عبدالله", workOrder: "WO-١٠٤٦", date: "٢٧ أغسطس ٢٠٢٦", subtotal: 800, vat: 120, total: 920, paid: 0, balance: 920, status: "معلق", discount: 0, car: "هونداي سوناتا ٢٠٢١", payments: [] },
-  { id: "INV-٢٠٢٦-٠٤٣", customer: "ناصر القحطاني", workOrder: "WO-١٠٤٣", date: "٢٥ أغسطس ٢٠٢٦", subtotal: 2100, vat: 315, total: 2415, paid: 1200, balance: 1215, status: "جزئي", discount: 0, car: "لكزس LX ٢٠٢٣", payments: [{ amount: 1200, method: "تحويل بنكي", date: "٢٥ أغسطس ٢٠٢٦" }] },
-  { id: "INV-٢٠٢٦-٠٤٠", customer: "طارق العمري", workOrder: "WO-١٠٤٠", date: "٢٣ أغسطس ٢٠٢٦", subtotal: 1800, vat: 270, total: 2070, paid: 2070, balance: 0, status: "مدفوع", discount: 0, car: "BMW X5 ٢٠٢٣", paidAt: "٢٣ أغسطس ٢٠٢٦", payments: [{ amount: 2070, method: "نقداً", date: "٢٣ أغسطس ٢٠٢٦" }] },
-  { id: "INV-٢٠٢٦-٠٣٨", customer: "ريم العتيبي", workOrder: "WO-١٠٣٨", date: "٢١ أغسطس ٢٠٢٦", subtotal: 650, vat: 97.5, total: 747.5, paid: 0, balance: 747.5, status: "متأخر", discount: 0, car: "كيا سبورتاج ٢٠٢٢", payments: [] },
-  { id: "INV-٢٠٢٦-٠٣٥", customer: "فيصل الحربي", workOrder: "WO-١٠٣٥", date: "١٩ أغسطس ٢٠٢٦", subtotal: 4200, vat: 630, total: 4830, paid: 4830, balance: 0, status: "مدفوع", discount: 5, car: "نيسان باترول ٢٠٢٣", paidAt: "١٩ أغسطس ٢٠٢٦", payments: [{ amount: 2000, method: "نقداً", date: "١٩ أغسطس ٢٠٢٦" }, { amount: 2830, method: "بطاقة ائتمانية", date: "١٩ أغسطس ٢٠٢٦" }] },
+  { id: "INV-٢٠٢٦-٠٤٧", customer: "العميل (كود C-01)", workOrder: "WO-١٠٤٧", date: "٢٧ أغسطس ٢٠٢٦", subtotal: 350, vat: 52.5, total: 402.5, paid: 402.5, balance: 0, status: "مدفوع", discount: 0, car: "تويوتا كامري ٢٠٢٢", paidAt: "٢٧ أغسطس ٢٠٢٦", payments: [{ amount: 402.5, method: "بطاقة ائتمانية", date: "٢٧ أغسطس ٢٠٢٦" }] },
+  { id: "INV-٢٠٢٦-٠٤٦", customer: "العميل (كود C-02)", workOrder: "WO-١٠٤٦", date: "٢٧ أغسطس ٢٠٢٦", subtotal: 800, vat: 120, total: 920, paid: 0, balance: 920, status: "معلق", discount: 0, car: "هونداي سوناتا ٢٠٢١", payments: [] },
+  { id: "INV-٢٠٢٦-٠٤٣", customer: "العميل (كود C-05)", workOrder: "WO-١٠٤٣", date: "٢٥ أغسطس ٢٠٢٦", subtotal: 2100, vat: 315, total: 2415, paid: 1200, balance: 1215, status: "جزئي", discount: 0, car: "لكزس LX ٢٠٢٣", payments: [{ amount: 1200, method: "تحويل بنكي", date: "٢٥ أغسطس ٢٠٢٦" }] },
+  { id: "INV-٢٠٢٦-٠٤٠", customer: "العميل (كود C-07)", workOrder: "WO-١٠٤٠", date: "٢٣ أغسطس ٢٠٢٦", subtotal: 1800, vat: 270, total: 2070, paid: 2070, balance: 0, status: "مدفوع", discount: 0, car: "BMW X5 ٢٠٢٣", paidAt: "٢٣ أغسطس ٢٠٢٦", payments: [{ amount: 2070, method: "نقداً", date: "٢٣ أغسطس ٢٠٢٦" }] },
+  { id: "INV-٢٠٢٦-٠٣٨", customer: "العميل (كود C-04)", workOrder: "WO-١٠٣٨", date: "٢١ أغسطس ٢٠٢٦", subtotal: 650, vat: 97.5, total: 747.5, paid: 0, balance: 747.5, status: "متأخر", discount: 0, car: "كيا سبورتاج ٢٠٢٢", payments: [] },
+  { id: "INV-٢٠٢٦-٠٣٥", customer: "العميل (كود C-03)", workOrder: "WO-١٠٣٥", date: "١٩ أغسطس ٢٠٢٦", subtotal: 4200, vat: 630, total: 4830, paid: 4830, balance: 0, status: "مدفوع", discount: 5, car: "نيسان باترول ٢٠٢٣", paidAt: "١٩ أغسطس ٢٠٢٦", payments: [{ amount: 2000, method: "نقداً", date: "١٩ أغسطس ٢٠٢٦" }, { amount: 2830, method: "بطاقة ائتمانية", date: "١٩ أغسطس ٢٠٢٦" }] },
 ];
 
 export const initialQuotations: Quotation[] = [
   {
-    id: "QT-٢٠٢٦-٠٢٣", customer: "فيصل الحربي", car: "نيسان باترول ٢٠٢٣",
+    id: "QT-٢٠٢٦-٠٢٣", customer: "العميل (كود C-03)", car: "نيسان باترول ٢٠٢٣",
     date: "٢٧ أغسطس ٢٠٢٦", validUntil: "٣ سبتمبر ٢٠٢٦",
     services: [{ name: "تغيير فرامل أمامية", price: 350, qty: 1, decision: "مقبول" }, { name: "فحص شامل", price: 250, qty: 1, decision: "مقبول" }],
     parts: [{ name: "تيل فرامل Brembo", price: 220, qty: 1, decision: "مقبول" }, { name: "قرص فرامل أمامي", price: 380, qty: 2, decision: "مقبول" }],
@@ -161,7 +161,7 @@ export const initialQuotations: Quotation[] = [
     linkedInspection: "INSP-٠٠٣", presentedAt: "٢٧ أغسطس ٢٠٢٦",
   },
   {
-    id: "QT-٢٠٢٦-٠٢٢", customer: "طارق العمري", car: "BMW X5 ٢٠٢٣",
+    id: "QT-٢٠٢٦-٠٢٢", customer: "العميل (كود C-07)", car: "BMW X5 ٢٠٢٣",
     date: "٢٦ أغسطس ٢٠٢٦", validUntil: "٢ سبتمبر ٢٠٢٦",
     services: [{ name: "تعليق وتوازن", price: 500, qty: 1 }],
     parts: [{ name: "مساعد أمامي KYB", price: 850, qty: 2 }],
@@ -169,7 +169,7 @@ export const initialQuotations: Quotation[] = [
     presentedAt: "٢٦ أغسطس ٢٠٢٦",
   },
   {
-    id: "QT-٢٠٢٦-٠٢١", customer: "سارة عبدالله", car: "هونداي سوناتا ٢٠٢١",
+    id: "QT-٢٠٢٦-٠٢١", customer: "العميل (كود C-02)", car: "هونداي سوناتا ٢٠٢١",
     date: "٢٥ أغسطس ٢٠٢٦", validUntil: "١ سبتمبر ٢٠٢٦",
     services: [{ name: "فحص شامل", price: 250, qty: 1, decision: "مرفوض", rejectionReason: "العميل يريد مراجعة عرض آخر" }, { name: "تنظيف محرك", price: 150, qty: 1, decision: "مرفوض", rejectionReason: "خارج الميزانية" }],
     parts: [],
@@ -177,7 +177,7 @@ export const initialQuotations: Quotation[] = [
     presentedAt: "٢٥ أغسطس ٢٠٢٦",
   },
   {
-    id: "QT-٢٠٢٦-٠٢٠", customer: "ناصر القحطاني", car: "لكزس LX ٢٠٢٣",
+    id: "QT-٢٠٢٦-٠٢٠", customer: "العميل (كود C-05)", car: "لكزس LX ٢٠٢٣",
     date: "٢٤ أغسطس ٢٠٢٦", validUntil: "٣١ أغسطس ٢٠٢٦",
     services: [{ name: "صيانة دورية ١٠K", price: 800, qty: 1, decision: "مقبول" }],
     parts: [{ name: "زيت محرك Mobil 1 5W-40", price: 280, qty: 1, decision: "مقبول" }, { name: "فلتر زيت", price: 45, qty: 1, decision: "مقبول" }, { name: "فلتر هواء", price: 85, qty: 1, decision: "مقبول" }],
@@ -202,12 +202,12 @@ export const initialDepartments: Department[] = [
 ];
 
 export const initialEmployees: Employee[] = [
-  { id: "EMP-٠١", name: "خالد إبراهيم", role: "رئيس قسم", dept: "الميكانيكا العامة", phone: "٠٥٠١١١٢٢٣٣", status: "نشط", since: "يناير ٢٠٢٠", tasks: 4, email: "k.ibrahim@autoserve.sa", address: "الرياض — حي النزهة", basicSalary: 8500 },
-  { id: "EMP-٠٢", name: "محمد علي", role: "فني أول", dept: "الكهرباء والكمبيوتر", phone: "٠٥٥٢٢٣٣٤٤٥", status: "نشط", since: "مارس ٢٠٢١", tasks: 5, email: "m.ali@autoserve.sa", address: "الرياض — حي الملز", basicSalary: 6800 },
-  { id: "EMP-٠٣", name: "عمر حسن", role: "رئيس قسم", dept: "الهيكل والدهان", phone: "٠٥٦٣٣٤٤٥٥٦", status: "نشط", since: "يوليو ٢٠١٩", tasks: 2, email: "o.hassan@autoserve.sa", address: "الرياض — حي العليا", basicSalary: 9000 },
-  { id: "EMP-٠٤", name: "سامي نور", role: "فني مكيفات", dept: "الميكانيكا العامة", phone: "٠٥٤٤٤٥٥٦٦٧", status: "مشغول", since: "أكتوبر ٢٠٢٢", tasks: 6, email: "s.noor@autoserve.sa", address: "الرياض — حي الروضة", basicSalary: 5500, statusReason: "مكلّف بمهمة طارئة حتى نهاية الأسبوع" },
-  { id: "EMP-٠٥", name: "يوسف كريم", role: "فني إطارات", dept: "الميكانيكا العامة", phone: "٠٥٩٦٦٧٧٨٨٩", status: "نشط", since: "فبراير ٢٠٢٣", tasks: 1, email: "y.karim@autoserve.sa", address: "الرياض — حي الصحافة", basicSalary: 4800 },
-  { id: "EMP-٠٦", name: "ليلى أحمد", role: "رئيسة خدمة عملاء", dept: "خدمة العملاء", phone: "٠٥٣٧٧٨٨٩٩٠", status: "نشط", since: "يونيو ٢٠٢٠", tasks: 0, email: "l.ahmed@autoserve.sa", address: "الرياض — حي الياسمين", basicSalary: 7200 },
+  { id: "EMP-٠١", name: "خالد إبراهيم", role: "رئيس قسم", dept: "الميكانيكا العامة", phone: "٠٥X-XXXX-••••", status: "نشط", since: "يناير ٢٠٢٠", tasks: 4, email: "k.ibrahim@autoserve.sa", address: "الرياض — حي النزهة", basicSalary: 8500 },
+  { id: "EMP-٠٢", name: "محمد علي", role: "فني أول", dept: "الكهرباء والكمبيوتر", phone: "٠٥X-XXXX-••••", status: "نشط", since: "مارس ٢٠٢١", tasks: 5, email: "m.ali@autoserve.sa", address: "الرياض — حي الملز", basicSalary: 6800 },
+  { id: "EMP-٠٣", name: "عمر حسن", role: "رئيس قسم", dept: "الهيكل والدهان", phone: "٠٥X-XXXX-••••", status: "نشط", since: "يوليو ٢٠١٩", tasks: 2, email: "o.hassan@autoserve.sa", address: "الرياض — حي العليا", basicSalary: 9000 },
+  { id: "EMP-٠٤", name: "سامي نور", role: "فني مكيفات", dept: "الميكانيكا العامة", phone: "٠٥X-XXXX-••••", status: "مشغول", since: "أكتوبر ٢٠٢٢", tasks: 6, email: "s.noor@autoserve.sa", address: "الرياض — حي الروضة", basicSalary: 5500, statusReason: "مكلّف بمهمة طارئة حتى نهاية الأسبوع" },
+  { id: "EMP-٠٥", name: "يوسف كريم", role: "فني إطارات", dept: "الميكانيكا العامة", phone: "٠٥X-XXXX-••••", status: "نشط", since: "فبراير ٢٠٢٣", tasks: 1, email: "y.karim@autoserve.sa", address: "الرياض — حي الصحافة", basicSalary: 4800 },
+  { id: "EMP-٠٦", name: "ليلى أحمد", role: "رئيسة خدمة عملاء", dept: "خدمة العملاء", phone: "٠٥X-XXXX-••••", status: "نشط", since: "يونيو ٢٠٢٠", tasks: 0, email: "l.ahmed@autoserve.sa", address: "الرياض — حي الياسمين", basicSalary: 7200 },
 ];
 
 export const initialSuppliers: Supplier[] = [
@@ -268,7 +268,7 @@ export const initialInspectionTemplates: InspectionTemplate[] = [
 ];
 
 export const initialCustomInspections: CustomInspection[] = [
-  { id: "INSP-٠٠١", name: "فحص ما قبل رحلة طويلة — ناصر القحطاني", car: "لكزس LX ٢٠٢٣", date: "٢٥ أغسطس ٢٠٢٦", tech: "خالد إبراهيم", points: 18, result: "ممتاز", status: "مكتمل", customerSignature: true, damages: [] },
+  { id: "INSP-٠٠١", name: "فحص ما قبل رحلة طويلة — العميل (كود C-05)", car: "لكزس LX ٢٠٢٣", date: "٢٥ أغسطس ٢٠٢٦", tech: "خالد إبراهيم", points: 18, result: "ممتاز", status: "مكتمل", customerSignature: true, damages: [] },
   { id: "INSP-٠٠٢", name: "فحص ضمان — هونداي سوناتا", car: "هونداي سوناتا ٢٠٢١", date: "٢٦ أغسطس ٢٠٢٦", tech: "محمد علي", points: 22, result: "يحتاج صيانة", status: "مكتمل", customerSignature: true, damages: [{ location: "الركن الأمامي الأيسر", note: "خدش قديم من حادث سابق", hasPhoto: true }, { location: "الباب الخلفي الأيمن", note: "أثر صدأ خفيف", hasPhoto: false }] },
   { id: "INSP-٠٠٣", name: "فحص بعد حادث", car: "كيا سبورتاج ٢٠٢٢", date: "٢٧ أغسطس ٢٠٢٦", tech: "عمر حسن", points: 35, result: "—", status: "جاري", customerSignature: false, damages: [{ location: "المقدمة", note: "تلف واضح في الرادياتير وسطح المحرك", hasPhoto: true }] },
 ];
