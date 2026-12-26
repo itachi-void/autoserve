@@ -70,7 +70,7 @@ export default function WorkOrders({ recordFocus }: { recordFocus?: RecordFocus 
       <FilterPills options={filters} selected={filter} onChange={setFilter} />
 
       {/* Orders */}
-      <div className="space-y-3">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
         {filtered.length === 0 && (
           <EmptyState
             icon="🔧"
@@ -80,7 +80,7 @@ export default function WorkOrders({ recordFocus }: { recordFocus?: RecordFocus 
           />
         )}
         {filtered.map((o) => (
-          <div key={o.id} className="bg-card border border-border rounded-xl p-4 sm:p-5 hover:border-primary/40 transition-all cursor-pointer">
+          <div key={o.id} className="bg-card border border-border rounded-xl p-3.5 sm:p-4 hover:border-primary/40 transition-all cursor-pointer flex flex-col justify-between">
             <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 mb-3">
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="font-mono text-primary text-sm font-semibold">{o.id}</span>
