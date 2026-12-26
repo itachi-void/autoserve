@@ -115,7 +115,7 @@ export default function Login({ onForgotPassword }: Props) {
             <button
               type="button"
               onClick={() => setShowServerModal(true)}
-              className="w-full mt-3 py-2 text-xs text-muted-foreground hover:text-primary transition-colors flex items-center justify-center gap-1.5 border border-dashed border-border rounded-xl"
+              className="w-full mt-2 py-1.5 text-xs text-muted-foreground hover:text-primary transition-colors flex items-center justify-center gap-1.5 border border-dashed border-border rounded-xl"
             >
               <Server size={13} />
               <span>إعدادات ربط الخادم (Backend Settings)</span>
